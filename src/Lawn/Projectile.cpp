@@ -98,6 +98,11 @@ void Projectile::ProjectileInitialize(int theX, int theY, int theRenderOrder, in
 	mProjectileAge = 0;
 	mClickBackoffCounter = 0;
 	mAnimTicksPerFrame = 0;
+	mPierceCount = 0;
+	for (int i = 0; i < 4; i++)
+	{
+		mPiercedZombies[i] = ZombieID::ZOMBIEID_NULL;
+	}
 
 	switch (mProjectileType)
 	{
@@ -236,6 +241,22 @@ Zombie* Projectile::FindCollisionTarget()
 	{
 		if (aZombie->mDead)
 			continue;
+
+		if (mProjectileType == ProjectileType::PROJECTILE_SPIKE && mMotionType == ProjectileMotion::MOTION_STRAIGHT && mPierceCount > 0)
+		{
+			ZombieID aZombieID = mBoard->ZombieGetID(aZombie);
+			bool aAlreadyHit = false;
+			for (int i = 0; i < mPierceCount; i++)
+			{
+				if (mPiercedZombies[i] == aZombieID)
+				{
+					aAlreadyHit = true;
+					break;
+				}
+			}
+			if (aAlreadyHit)
+				continue;
+		}
 		if ((aZombie->mZombieType == ZombieType::ZOMBIE_BOSS || aZombie->mRow == mRow) && aZombie->EffectedByDamage(static_cast<unsigned int>(mDamageRangeFlags)))
 		{
 			if (aZombie->mZombiePhase == ZombiePhase::PHASE_SNORKEL_WALKING_IN_POOL && mPosZ <= 45.0f)
@@ -838,7 +859,16 @@ void Projectile::DoImpact(Zombie* theZombie)
 	else if (theZombie)
 	{
 		unsigned int aDamageFlags = GetDamageFlags(theZombie);
-		theZombie->TakeDamage(GetProjectileDef().mDamage, aDamageFlags);
+		int aDamage = GetProjectileDef().mDamage;
+		if (mProjectileType == ProjectileType::PROJECTILE_SPIKE && mMotionType == ProjectileMotion::MOTION_STRAIGHT)
+		{
+			aDamage = std::max(5, aDamage - mPierceCount * 5);
+		}
+		else if (mProjectileType == ProjectileType::PROJECTILE_PEA && mMotionType == ProjectileMotion::MOTION_BACKWARDS)
+		{
+			aDamage = 35;
+		}
+		theZombie->TakeDamage(aDamage, aDamageFlags);
 	}
 
 	float aLastPosX = mPosX - mVelX;
@@ -934,6 +964,17 @@ void Projectile::DoImpact(Zombie* theZombie)
 		{
 			mApp->AddPvzpParticle(aSplatPosX, aSplatPosY, mRenderOrder + 1, aEffect);
 		}
+	}
+
+	if (mProjectileType == ProjectileType::PROJECTILE_SPIKE && mMotionType == ProjectileMotion::MOTION_STRAIGHT && theZombie)
+	{
+		if (mPierceCount < 4)
+		{
+			mPiercedZombies[mPierceCount] = mBoard->ZombieGetID(theZombie);
+			mPierceCount++;
+		}
+		if (mPierceCount < 4)
+			return;
 	}
 
 	Die();

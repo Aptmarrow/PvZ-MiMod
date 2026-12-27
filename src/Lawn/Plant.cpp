@@ -48,33 +48,33 @@
 
 constinit const PlantDefinition gPlantDefs[SeedType::NUM_SEED_TYPES] = {
 	{ .mSeedType = SeedType::SEED_PEASHOOTER,        .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_PEASHOOTER,    .mPacketIndex = 0,  .mSeedCost = 100, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "PEASHOOTER" },
-	{ .mSeedType = SeedType::SEED_SUNFLOWER,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_SUNFLOWER,     .mPacketIndex = 1,  .mSeedCost = 50,  .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 2500, .mPlantName = "SUNFLOWER" },
+	{ .mSeedType = SeedType::SEED_SUNFLOWER,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_SUNFLOWER,     .mPacketIndex = 1,  .mSeedCost = 50,  .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 2000, .mPlantName = "SUNFLOWER" },
 	{ .mSeedType = SeedType::SEED_CHERRYBOMB,        .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_CHERRYBOMB,    .mPacketIndex = 3,  .mSeedCost = 150, .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "CHERRY_BOMB" },
 	{ .mSeedType = SeedType::SEED_WALLNUT,           .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_WALLNUT,       .mPacketIndex = 2,  .mSeedCost = 50,  .mRefreshTime = 3000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "WALL_NUT" },
-	{ .mSeedType = SeedType::SEED_POTATOMINE,        .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_POTATOMINE,    .mPacketIndex = 37, .mSeedCost = 25,  .mRefreshTime = 3000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "POTATO_MINE" },
+	{ .mSeedType = SeedType::SEED_POTATOMINE,        .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_POTATOMINE,    .mPacketIndex = 37, .mSeedCost = 25,  .mRefreshTime = 2000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "POTATO_MINE" },
 	{ .mSeedType = SeedType::SEED_SNOWPEA,           .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_SNOWPEA,       .mPacketIndex = 4,  .mSeedCost = 175, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "SNOW_PEA" },
 	{ .mSeedType = SeedType::SEED_CHOMPER,           .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_CHOMPER,       .mPacketIndex = 31, .mSeedCost = 150, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "CHOMPER" },
 	{ .mSeedType = SeedType::SEED_REPEATER,          .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_REPEATER,      .mPacketIndex = 5,  .mSeedCost = 200, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "REPEATER" },
 	{ .mSeedType = SeedType::SEED_PUFFSHROOM,        .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_PUFFSHROOM,    .mPacketIndex = 6,  .mSeedCost = 0,   .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "PUFF_SHROOM" },
-	{ .mSeedType = SeedType::SEED_SUNSHROOM,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_SUNSHROOM,     .mPacketIndex = 7,  .mSeedCost = 25,  .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 2500, .mPlantName = "SUN_SHROOM" },
+	{ .mSeedType = SeedType::SEED_SUNSHROOM,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_SUNSHROOM,     .mPacketIndex = 7,  .mSeedCost = 25,  .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 2000, .mPlantName = "SUN_SHROOM" },
 	{ .mSeedType = SeedType::SEED_FUMESHROOM,        .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_FUMESHROOM,    .mPacketIndex = 9,  .mSeedCost = 75,  .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "FUME_SHROOM" },
-	{ .mSeedType = SeedType::SEED_GRAVEBUSTER,       .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_GRAVE_BUSTER,  .mPacketIndex = 40, .mSeedCost = 75,  .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "GRAVE_BUSTER" },
+	{ .mSeedType = SeedType::SEED_GRAVEBUSTER,       .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_GRAVE_BUSTER,  .mPacketIndex = 40, .mSeedCost = 50,  .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "GRAVE_BUSTER" },
 	{ .mSeedType = SeedType::SEED_HYPNOSHROOM,       .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_HYPNOSHROOM,   .mPacketIndex = 10, .mSeedCost = 75,  .mRefreshTime = 3000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "HYPNO_SHROOM" },
 	{ .mSeedType = SeedType::SEED_SCAREDYSHROOM,     .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_SCRAREYSHROOM, .mPacketIndex = 33, .mSeedCost = 25,  .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "SCAREDY_SHROOM" },
 	{ .mSeedType = SeedType::SEED_ICESHROOM,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_ICESHROOM,     .mPacketIndex = 36, .mSeedCost = 75,  .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "ICE_SHROOM" },
-	{ .mSeedType = SeedType::SEED_DOOMSHROOM,        .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_DOOMSHROOM,    .mPacketIndex = 20, .mSeedCost = 125, .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "DOOM_SHROOM" },
+	{ .mSeedType = SeedType::SEED_DOOMSHROOM,        .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_DOOMSHROOM,    .mPacketIndex = 20, .mSeedCost = 175, .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "DOOM_SHROOM" },
 	{ .mSeedType = SeedType::SEED_LILYPAD,           .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_LILYPAD,       .mPacketIndex = 19, .mSeedCost = 25,  .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "LILY_PAD" },
 	{ .mSeedType = SeedType::SEED_SQUASH,            .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_SQUASH,        .mPacketIndex = 21, .mSeedCost = 50,  .mRefreshTime = 3000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "SQUASH" },
-	{ .mSeedType = SeedType::SEED_THREEPEATER,       .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_THREEPEATER,   .mPacketIndex = 12, .mSeedCost = 325, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "THREEPEATER" },
-	{ .mSeedType = SeedType::SEED_TANGLEKELP,        .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_TANGLEKELP,    .mPacketIndex = 17, .mSeedCost = 25,  .mRefreshTime = 3000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "TANGLE_KELP" },
+	{ .mSeedType = SeedType::SEED_THREEPEATER,       .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_THREEPEATER,   .mPacketIndex = 12, .mSeedCost = 300, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "THREEPEATER" },
+	{ .mSeedType = SeedType::SEED_TANGLEKELP,        .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_TANGLEKELP,    .mPacketIndex = 17, .mSeedCost = 25,  .mRefreshTime = 2000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "TANGLE_KELP" },
 	{ .mSeedType = SeedType::SEED_JALAPENO,          .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_JALAPENO,      .mPacketIndex = 11, .mSeedCost = 125, .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "JALAPENO" },
 	{ .mSeedType = SeedType::SEED_SPIKEWEED,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_SPIKEWEED,     .mPacketIndex = 22, .mSeedCost = 100, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "SPIKEWEED" },
 	{ .mSeedType = SeedType::SEED_TORCHWOOD,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_TORCHWOOD,     .mPacketIndex = 29, .mSeedCost = 175, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "TORCHWOOD" },
 	{ .mSeedType = SeedType::SEED_TALLNUT,           .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_TALLNUT,       .mPacketIndex = 28, .mSeedCost = 125, .mRefreshTime = 3000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "TALL_NUT" },
-	{ .mSeedType = SeedType::SEED_SEASHROOM,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_SEASHROOM,     .mPacketIndex = 39, .mSeedCost = 0,   .mRefreshTime = 3000,   .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "SEA_SHROOM" },
+	{ .mSeedType = SeedType::SEED_SEASHROOM,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_SEASHROOM,     .mPacketIndex = 39, .mSeedCost = 0,   .mRefreshTime = 750,   .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "SEA_SHROOM" },
 	{ .mSeedType = SeedType::SEED_PLANTERN,          .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_PLANTERN,      .mPacketIndex = 38, .mSeedCost = 25,  .mRefreshTime = 3000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 2500, .mPlantName = "PLANTERN" },
 	{ .mSeedType = SeedType::SEED_CACTUS,            .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_CACTUS,        .mPacketIndex = 15, .mSeedCost = 125, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "CACTUS" },
-	{ .mSeedType = SeedType::SEED_BLOVER,            .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_BLOVER,        .mPacketIndex = 18, .mSeedCost = 100, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "BLOVER" },
+	{ .mSeedType = SeedType::SEED_BLOVER,            .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_BLOVER,        .mPacketIndex = 18, .mSeedCost = 75, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "BLOVER" },
 	{ .mSeedType = SeedType::SEED_SPLITPEA,          .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_SPLITPEA,      .mPacketIndex = 32, .mSeedCost = 125, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "SPLIT_PEA" },
 	{ .mSeedType = SeedType::SEED_STARFRUIT,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_STARFRUIT,     .mPacketIndex = 30, .mSeedCost = 125, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "STARFRUIT" },
 	{ .mSeedType = SeedType::SEED_PUMPKINSHELL,      .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_PUMPKIN,       .mPacketIndex = 25, .mSeedCost = 125, .mRefreshTime = 3000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "PUMPKIN" },
@@ -85,14 +85,14 @@ constinit const PlantDefinition gPlantDefs[SeedType::NUM_SEED_TYPES] = {
 	{ .mSeedType = SeedType::SEED_INSTANT_COFFEE,    .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_COFFEEBEAN,    .mPacketIndex = 33, .mSeedCost = 75,  .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "COFFEE_BEAN" },
 	{ .mSeedType = SeedType::SEED_GARLIC,            .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_GARLIC,        .mPacketIndex = 8,  .mSeedCost = 50,  .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "GARLIC" },
 	{ .mSeedType = SeedType::SEED_UMBRELLA,          .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_UMBRELLALEAF,  .mPacketIndex = 23, .mSeedCost = 100, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "UMBRELLA_LEAF" },
-	{ .mSeedType = SeedType::SEED_MARIGOLD,          .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_MARIGOLD,      .mPacketIndex = 24, .mSeedCost = 50,  .mRefreshTime = 3000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 2500, .mPlantName = "MARIGOLD" },
+	{ .mSeedType = SeedType::SEED_MARIGOLD,          .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_MARIGOLD,      .mPacketIndex = 24, .mSeedCost = 50,  .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 1200, .mPlantName = "MARIGOLD" },
 	{ .mSeedType = SeedType::SEED_MELONPULT,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_MELONPULT,     .mPacketIndex = 14, .mSeedCost = 300, .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 300,  .mPlantName = "MELON_PULT" },
 	{ .mSeedType = SeedType::SEED_GATLINGPEA,        .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_GATLINGPEA,    .mPacketIndex = 5,  .mSeedCost = 250, .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "GATLING_PEA" },
-	{ .mSeedType = SeedType::SEED_TWINSUNFLOWER,     .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_TWIN_SUNFLOWER,.mPacketIndex = 1,  .mSeedCost = 150, .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 2500, .mPlantName = "TWIN_SUNFLOWER" },
+	{ .mSeedType = SeedType::SEED_TWINSUNFLOWER,     .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_TWIN_SUNFLOWER,.mPacketIndex = 1,  .mSeedCost = 150, .mRefreshTime = 3000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 2000, .mPlantName = "TWIN_SUNFLOWER" },
 	{ .mSeedType = SeedType::SEED_GLOOMSHROOM,       .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_GLOOMSHROOM,   .mPacketIndex = 27, .mSeedCost = 150, .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 200,  .mPlantName = "GLOOM_SHROOM" },
 	{ .mSeedType = SeedType::SEED_CATTAIL,           .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_CATTAIL,       .mPacketIndex = 27, .mSeedCost = 225, .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 150,  .mPlantName = "CATTAIL" },
 	{ .mSeedType = SeedType::SEED_WINTERMELON,       .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_WINTER_MELON,  .mPacketIndex = 27, .mSeedCost = 200, .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_SHOOTER, .mLaunchRate = 300,  .mPlantName = "WINTER_MELON" },
-	{ .mSeedType = SeedType::SEED_GOLD_MAGNET,       .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_GOLD_MAGNET,   .mPacketIndex = 27, .mSeedCost = 50,  .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "GOLD_MAGNET" },
+	{ .mSeedType = SeedType::SEED_GOLD_MAGNET,       .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_GOLD_MAGNET,   .mPacketIndex = 27, .mSeedCost = 75,  .mRefreshTime = 3000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "GOLD_MAGNET" },
 	{ .mSeedType = SeedType::SEED_SPIKEROCK,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_SPIKEROCK,     .mPacketIndex = 27, .mSeedCost = 125, .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "SPIKEROCK" },
 	{ .mSeedType = SeedType::SEED_COBCANNON,         .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_COBCANNON,     .mPacketIndex = 16, .mSeedCost = 500, .mRefreshTime = 5000,   .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 600,  .mPlantName = "COB_CANNON" },
 	{ .mSeedType = SeedType::SEED_IMITATER,          .mPlantImage = nullptr, .mReanimationType = ReanimationType::REANIM_IMITATER,      .mPacketIndex = 33, .mSeedCost = 0,   .mRefreshTime = 750,    .mSubClass = PlantSubClass::SUBCLASS_NORMAL,  .mLaunchRate = 0,    .mPlantName = "IMITATER" },
@@ -150,6 +150,11 @@ void Plant::PlantInitialize(int theGridX, int theGridY, SeedType theSeedType, Se
 	mWidth = 80;
 	mHeight = 80;
 	memset(mMagnetItems, 0, sizeof(mMagnetItems));
+	mMarigoldCoinCount = 0;
+	mGoldMagnetMetalCountdown = 0;
+	mCoffeeCountdown = 0;
+	mCoffeeSpeedAccum = 0;
+	mCoffeeParticleID = ParticleSystemID::PARTICLESYSTEMID_NULL;
 	const PlantDefinition& aPlantDef = GetPlantDefinition(theSeedType);
 	mIsAsleep = false;
 	mWakeUpCounter = 0;
@@ -306,7 +311,7 @@ void Plant::PlantInitialize(int theGridX, int theGridY, SeedType theSeedType, Se
 		break;
 	case SeedType::SEED_GARLIC:
 		PVZP_ASSERT(aBodyReanim);
-		mPlantHealth = 400;
+		mPlantHealth = 2000;
 		aBodyReanim->SetTruncateDisappearingFrames();
 		break;
 	case SeedType::SEED_GOLD_MAGNET:
@@ -386,7 +391,7 @@ void Plant::PlantInitialize(int theGridX, int theGridY, SeedType theSeedType, Se
 			aBodyReanim->SetFramesForLayer("anim_bigidle");
 
 		mState = PlantState::STATE_SUNSHROOM_SMALL;
-		mStateCountdown = 12000;
+		mStateCountdown = 9000;
 
 		break;
 	}
@@ -412,7 +417,7 @@ void Plant::PlantInitialize(int theGridX, int theGridY, SeedType theSeedType, Se
 		break;
 	case SeedType::SEED_PLANTERN:
 	{
-		mStateCountdown = 50;
+		mStateCountdown = 200;
 
 		if (!IsOnBoard() || mApp->mGameMode != GameMode::GAMEMODE_CHALLENGE_ZEN_GARDEN)
 		{
@@ -797,7 +802,7 @@ bool Plant::FindTargetAndFire(int theRow, PlantWeapon thePlantWeapon)
 		case SeedType::SEED_WINTERMELON:    mShootingCounter = 36;  break;
 		case SeedType::SEED_KERNELPULT:
 		{
-			if (Sexy::Rand(4) == 0)
+			if (Sexy::Rand(10) < 3)
 			{
 				aBodyReanim = mApp->ReanimationGet(mBodyReanimID);
 				aBodyReanim->AssignRenderGroupToPrefix("Cornpult_butter", RENDER_GROUP_NORMAL);
@@ -961,7 +966,11 @@ void Plant::UpdateShooter()
 		else if (mSeedType == SeedType::SEED_SPLITPEA)
 		{
 			FindTargetAndFire(mRow, PlantWeapon::WEAPON_PRIMARY);
-			FindTargetAndFire(mRow, PlantWeapon::WEAPON_SECONDARY);
+			bool aBackFired = FindTargetAndFire(mRow, PlantWeapon::WEAPON_SECONDARY);
+			if (!aBackFired)
+			{
+				mLaunchCounter = 102 - Sexy::Rand(15);
+			}
 		}
 		else if (mSeedType == SeedType::SEED_CACTUS)
 		{
@@ -1057,7 +1066,13 @@ void Plant::UpdateProductionPlant()
 		}
 		else if (mSeedType == SeedType::SEED_MARIGOLD)
 		{
-			mBoard->AddCoin(mX, mY, (Sexy::Rand(100) < 10) ? CoinType::COIN_GOLD : CoinType::COIN_SILVER, CoinMotion::COIN_MOTION_COIN);
+			mBoard->AddCoin(mX, mY, (Sexy::Rand(100) < 30) ? CoinType::COIN_GOLD : CoinType::COIN_SILVER, CoinMotion::COIN_MOTION_COIN);
+			mMarigoldCoinCount++;
+			if (mMarigoldCoinCount >= 3)
+			{
+				mMarigoldCoinCount = 0;
+				mBoard->AddCoin(mX, mY, CoinType::COIN_SUN, CoinMotion::COIN_MOTION_FROM_PLANT);
+			}
 		}
 
 		if (mApp->mGameMode == GameMode::GAMEMODE_CHALLENGE_BIG_TIME)
@@ -1324,7 +1339,7 @@ void Plant::UpdateScaredyShroom()
 			continue;
 		Rect aZombieRect = aZombie->GetZombieRect();
 		int aDiffY = (aZombie->mZombieType == ZombieType::ZOMBIE_BOSS) ? 0 : (aZombie->mRow - mRow);
-		if (!aZombie->mMindControlled && !aZombie->IsDeadOrDying() && aDiffY <= 1 && aDiffY >= -1 && GetCircleRectOverlap(mX, mY + 20.0f, 120, aZombieRect))
+		if (!aZombie->mMindControlled && !aZombie->IsDeadOrDying() && aDiffY == 0 && GetCircleRectOverlap(mX, mY + 20.0f, 120, aZombieRect))
 		{
 			aHasZombieNearby = true;
 			break;
@@ -1372,6 +1387,40 @@ void Plant::UpdateScaredyShroom()
 	if (mState != PlantState::STATE_READY)
 	{
 		mLaunchCounter = mLaunchRate;
+	}
+}
+
+void Plant::UpdatePlantern()
+{
+	if (!IsInPlay() || mBoard == nullptr || mApp->IsIZombieLevel() || mBoard->HasLevelAwardDropped())
+		return;
+
+	if (mStateCountdown <= 0)
+	{
+		mStateCountdown = 200;
+
+		for (Plant* aPlant : mBoard->mPlants)
+		{
+			if (aPlant->mDead || aPlant->mSquished || aPlant->NotOnGround())
+				continue;
+
+			if (std::abs(aPlant->mRow - mRow) <= 1 && std::abs(aPlant->mPlantCol - mPlantCol) <= 1)
+			{
+				if (aPlant->mPlantHealth < aPlant->mPlantMaxHealth)
+				{
+					aPlant->mPlantHealth = std::min(aPlant->mPlantHealth + 20, aPlant->mPlantMaxHealth);
+					aPlant->mEatenFlashCountdown = std::max(aPlant->mEatenFlashCountdown, 25);
+					aPlant->AnimateNuts();
+				}
+			}
+		}
+
+		PvzpParticleSystem* aParticle = mApp->AddPvzpParticle(mX + 40.0f, mY + 40.0f, mRenderOrder + 1, ParticleEffect::PARTICLE_STARBURST);
+		if (aParticle)
+		{
+			aParticle->OverrideColor(nullptr, Color(120, 255, 140));
+			aParticle->OverrideScale(nullptr, 0.45f);
+		}
 	}
 }
 
@@ -1618,6 +1667,29 @@ void Plant::UpdateBlover()
 		aBodyReanim->SetFramesForLayer("anim_loop");
 		aBodyReanim->mLoopType = ReanimLoopType::REANIM_LOOP;
 	}
+
+	if (mState == PlantState::STATE_DOINGSPECIAL && mBoard)
+	{
+		for (Zombie* aZombie : mBoard->mZombies)
+		{
+			if (aZombie->mDead || aZombie->IsDeadOrDying() || aZombie->mMindControlled)
+				continue;
+			if (aZombie->mZombieType == ZombieType::ZOMBIE_BOSS ||
+				aZombie->mZombieType == ZombieType::ZOMBIE_BUNGEE ||
+				aZombie->mZombiePhase == ZombiePhase::PHASE_DIGGER_TUNNELING)
+				continue;
+
+			if (aZombie->mRow == mRow && aZombie->mPosX > mX)
+			{
+				if (aZombie->mIsEating)
+				{
+					aZombie->StopEating();
+				}
+				aZombie->mPosX = std::min(aZombie->mPosX + 1.5f, 820.0f);
+				aZombie->mX = static_cast<int>(aZombie->mPosX);
+			}
+		}
+	}
 }
 
 void Plant::UpdateFlowerPot()
@@ -1794,7 +1866,7 @@ void Plant::UpdateChomper()
 			if (doBite)
 			{
 				mApp->PlayFoley(FoleyType::FOLEY_SPLAT);
-				aZombie->TakeDamage(40, 0U);
+				aZombie->TakeDamage(100, 0U);
 				mState = PlantState::STATE_CHOMPER_BITING_MISSED;
 			}
 			else if (doMiss)
@@ -1819,7 +1891,7 @@ void Plant::UpdateChomper()
 			}
 
 			mState = PlantState::STATE_CHOMPER_DIGESTING;
-			mStateCountdown = 4000;
+			mStateCountdown = 2200;
 		}
 	}
 	else if (mState == PlantState::STATE_CHOMPER_DIGESTING)
@@ -1841,7 +1913,7 @@ MagnetItem* Plant::GetFreeMagnetItem()
 {
 	if (mSeedType == SeedType::SEED_GOLD_MAGNET)
 	{
-		for (int i = 0; i < MAX_MAGNET_ITEMS; i++)
+		for (int i = 1; i < MAX_MAGNET_ITEMS; i++)
 		{
 			if (mMagnetItems[i].mItemType == MagnetItemType::MAGNET_ITEM_NONE)
 			{
@@ -1857,12 +1929,20 @@ MagnetItem* Plant::GetFreeMagnetItem()
 
 void Plant::MagnetShroomAttactItem(Zombie* theZombie)
 {
-	mState = PlantState::STATE_MAGNETSHROOM_SUCKING;
-	mStateCountdown = 1500;
-	PlayBodyReanim("anim_shooting", ReanimLoopType::REANIM_PLAY_ONCE_AND_HOLD, 20, 12.0f);
+	if (mSeedType == SeedType::SEED_GOLD_MAGNET)
+	{
+		mGoldMagnetMetalCountdown = 1500;
+		mState = PlantState::STATE_READY;
+	}
+	else
+	{
+		mState = PlantState::STATE_MAGNETSHROOM_SUCKING;
+		mStateCountdown = 1000;
+		PlayBodyReanim("anim_shooting", ReanimLoopType::REANIM_PLAY_ONCE_AND_HOLD, 20, 12.0f);
+	}
 	mApp->PlayFoley(FoleyType::FOLEY_MAGNETSHROOM);
 
-	MagnetItem* aMagnetItem = GetFreeMagnetItem();
+	MagnetItem* aMagnetItem = &mMagnetItems[0];
 	if (theZombie->mHelmType == HelmType::HELMTYPE_PAIL)
 	{
 		int aDamageIndex = theZombie->GetHelmDamageIndex();
@@ -2055,107 +2135,123 @@ void Plant::UpdateMagnetShroom()
 	}
 	else
 	{
-		float aClosestDistance = 0.0f;
-		Zombie* aClosestZombie = nullptr;
+		TryStealMetalItem();
+	}
+}
 
-		for (Zombie* aZombie : mBoard->mZombies)
+bool Plant::TryStealMetalItem()
+{
+	float aClosestDistance = 0.0f;
+	Zombie* aClosestZombie = nullptr;
+
+	for (Zombie* aZombie : mBoard->mZombies)
+	{
+		if (aZombie->mDead)
+			continue;
+		int aDiffY = aZombie->mRow - mRow;
+		Rect aZombieRect = aZombie->GetZombieRect();
+
+		if (aZombie->mMindControlled)
+			continue;
+
+		if (!aZombie->mHasHead)
+			continue;
+
+		if (aZombie->mZombieHeight != ZombieHeight::HEIGHT_ZOMBIE_NORMAL || aZombie->mZombiePhase == ZombiePhase::PHASE_RISING_FROM_GRAVE)
+			continue;
+
+		if (aZombie->IsDeadOrDying())
+			continue;
+
+		if (aZombieRect.mX > BOARD_WIDTH || aDiffY > 2 || aDiffY < -2)
+			continue;
+
+		if (aZombie->mZombiePhase == ZombiePhase::PHASE_DIGGER_TUNNELING ||
+			aZombie->mZombiePhase == ZombiePhase::PHASE_DIGGER_STUNNED ||
+			aZombie->mZombiePhase == ZombiePhase::PHASE_DIGGER_WALKING ||
+			aZombie->mZombieType == ZombieType::ZOMBIE_POGO)
 		{
-			if (aZombie->mDead)
+			if (!aZombie->mHasObject)
 				continue;
-			int aDiffY = aZombie->mRow - mRow;
-			Rect aZombieRect = aZombie->GetZombieRect();
-
-			if (aZombie->mMindControlled)
-				continue;
-
-			if (!aZombie->mHasHead)
-				continue;
-
-			if (aZombie->mZombieHeight != ZombieHeight::HEIGHT_ZOMBIE_NORMAL || aZombie->mZombiePhase == ZombiePhase::PHASE_RISING_FROM_GRAVE)
-				continue;
-
-			if (aZombie->IsDeadOrDying())
-				continue;
-
-			if (aZombieRect.mX > BOARD_WIDTH || aDiffY > 2 || aDiffY < -2)
-				continue;
-
-			if (aZombie->mZombiePhase == ZombiePhase::PHASE_DIGGER_TUNNELING ||
-				aZombie->mZombiePhase == ZombiePhase::PHASE_DIGGER_STUNNED ||
-				aZombie->mZombiePhase == ZombiePhase::PHASE_DIGGER_WALKING ||
-				aZombie->mZombieType == ZombieType::ZOMBIE_POGO)
-			{
-				if (!aZombie->mHasObject)
-					continue;
-			}
-			else if (!(aZombie->mHelmType == HelmType::HELMTYPE_PAIL ||
-				aZombie->mHelmType == HelmType::HELMTYPE_FOOTBALL ||
-				aZombie->mShieldType == ShieldType::SHIELDTYPE_DOOR ||
-				aZombie->mShieldType == ShieldType::SHIELDTYPE_LADDER ||
-				aZombie->mZombiePhase == ZombiePhase::PHASE_JACK_IN_THE_BOX_RUNNING))
-				continue;
-
-			int aRadius = aZombie->mIsEating ? 320 : 270;
-			if (GetCircleRectOverlap(mX, mY + 20, aRadius, aZombieRect))
-			{
-				float aDistance = Distance2D(mX, mY, aZombieRect.mX, aZombieRect.mY);
-				aDistance += abs(aDiffY) * 80.0f;
-
-				if (aClosestZombie == nullptr || aDistance < aClosestDistance)
-				{
-					aClosestZombie = aZombie;
-					aClosestDistance = aDistance;
-				}
-			}
 		}
+		else if (!(aZombie->mHelmType == HelmType::HELMTYPE_PAIL ||
+			aZombie->mHelmType == HelmType::HELMTYPE_FOOTBALL ||
+			aZombie->mShieldType == ShieldType::SHIELDTYPE_DOOR ||
+			aZombie->mShieldType == ShieldType::SHIELDTYPE_LADDER ||
+			aZombie->mZombiePhase == ZombiePhase::PHASE_JACK_IN_THE_BOX_RUNNING))
+			continue;
 
-		if (aClosestZombie)
+		int aRadius = aZombie->mIsEating ? 320 : 270;
+		if (GetCircleRectOverlap(mX, mY + 20, aRadius, aZombieRect))
 		{
-			MagnetShroomAttactItem(aClosestZombie);
-			return;
-		}
+			float aDistance = Distance2D(mX, mY, aZombieRect.mX, aZombieRect.mY);
+			aDistance += abs(aDiffY) * 80.0f;
 
-		float aClosestLadderDist = 0.0f;
-		GridItem* aClosestLadder = nullptr;
-
-		for (GridItem* aGridItem : mBoard->mGridItems)
-		{
-			if (aGridItem->mDead)
-				continue;
-			if (aGridItem->mGridItemType == GridItemType::GRIDITEM_LADDER)
+			if (aClosestZombie == nullptr || aDistance < aClosestDistance)
 			{
-				int aDiffX = abs(aGridItem->mGridX - mPlantCol);
-				int aDiffY = abs(aGridItem->mGridY - mRow);
-				int aSquareDistance = std::max(aDiffX, aDiffY);
-				if (aSquareDistance <= 2)
-				{
-					float aDistance = aSquareDistance + aDiffY * 0.05f;
-					if (aClosestLadder == nullptr || aDistance < aClosestLadderDist)
-					{
-						aClosestLadder = aGridItem;
-						aClosestLadderDist = aDistance;
-					}
-				}
+				aClosestZombie = aZombie;
+				aClosestDistance = aDistance;
 			}
-		}
-
-		if (aClosestLadder)
-		{
-			mState = PlantState::STATE_MAGNETSHROOM_SUCKING;
-			mStateCountdown = 1500;
-			PlayBodyReanim("anim_shooting", ReanimLoopType::REANIM_PLAY_ONCE_AND_HOLD, 20, 12.0f);
-			mApp->PlayFoley(FoleyType::FOLEY_MAGNETSHROOM);
-
-			aClosestLadder->GridItemDie();
-
-			MagnetItem* aMagnetItem = GetFreeMagnetItem();
-			aMagnetItem->mPosX = mBoard->GridToPixelX(aClosestLadder->mGridX, aClosestLadder->mGridY) + 40;
-			aMagnetItem->mPosY = mBoard->GridToPixelY(aClosestLadder->mGridX, aClosestLadder->mGridY);
-			aMagnetItem->mDestOffsetX = RandRangeFloat(-10.0f, 10.0f) + 10.0f;
-			aMagnetItem->mDestOffsetY = RandRangeFloat(-10.0f, 10.0f);
-			aMagnetItem->mItemType = MagnetItemType::MAGNET_ITEM_LADDER_PLACED;
 		}
 	}
+
+	if (aClosestZombie)
+	{
+		MagnetShroomAttactItem(aClosestZombie);
+		return true;
+	}
+
+	float aClosestLadderDist = 0.0f;
+	GridItem* aClosestLadder = nullptr;
+
+	for (GridItem* aGridItem : mBoard->mGridItems)
+	{
+		if (aGridItem->mDead)
+			continue;
+		if (aGridItem->mGridItemType == GridItemType::GRIDITEM_LADDER)
+		{
+			int aDiffX = abs(aGridItem->mGridX - mPlantCol);
+			int aDiffY = abs(aGridItem->mGridY - mRow);
+			int aSquareDistance = std::max(aDiffX, aDiffY);
+			if (aSquareDistance <= 2)
+			{
+				float aDistance = aSquareDistance + aDiffY * 0.05f;
+				if (aClosestLadder == nullptr || aDistance < aClosestLadderDist)
+				{
+					aClosestLadder = aGridItem;
+					aClosestLadderDist = aDistance;
+				}
+			}
+		}
+	}
+
+	if (aClosestLadder)
+	{
+		if (mSeedType == SeedType::SEED_GOLD_MAGNET)
+		{
+			mGoldMagnetMetalCountdown = 1500;
+			mState = PlantState::STATE_READY;
+		}
+		else
+		{
+			mState = PlantState::STATE_MAGNETSHROOM_SUCKING;
+			mStateCountdown = 1000;
+			PlayBodyReanim("anim_shooting", ReanimLoopType::REANIM_PLAY_ONCE_AND_HOLD, 20, 12.0f);
+		}
+		mApp->PlayFoley(FoleyType::FOLEY_MAGNETSHROOM);
+
+		aClosestLadder->GridItemDie();
+
+		MagnetItem* aMagnetItem = &mMagnetItems[0];
+		aMagnetItem->mPosX = mBoard->GridToPixelX(aClosestLadder->mGridX, aClosestLadder->mGridY) + 40;
+		aMagnetItem->mPosY = mBoard->GridToPixelY(aClosestLadder->mGridX, aClosestLadder->mGridY);
+		aMagnetItem->mDestOffsetX = RandRangeFloat(-10.0f, 10.0f) + 10.0f;
+		aMagnetItem->mDestOffsetY = RandRangeFloat(-10.0f, 10.0f);
+		aMagnetItem->mItemType = MagnetItemType::MAGNET_ITEM_LADDER_PLACED;
+		return true;
+	}
+
+	return false;
 }
 
 Coin* Plant::FindGoldMagnetTarget()
@@ -2167,7 +2263,7 @@ Coin* Plant::FindGoldMagnetTarget()
 	{
 		if (aCoin->mDead)
 			continue;
-		if (aCoin->IsMoney() && aCoin->mCoinMotion != CoinMotion::COIN_MOTION_FROM_PRESENT && !aCoin->mIsBeingCollected && aCoin->mCoinAge >= 50)
+		if ((aCoin->IsMoney() || aCoin->IsSun()) && aCoin->mCoinMotion != CoinMotion::COIN_MOTION_FROM_PRESENT && !aCoin->mIsBeingCollected && aCoin->mCoinAge >= 50)
 		{
 			float aDistance = Distance2D(mX + mWidth / 2, mY + mHeight / 2, aCoin->mPosX + aCoin->mWidth / 2, aCoin->mPosY + aCoin->mHeight / 2);
 			if (aClosestCoin == nullptr || aDistance < aClosestDistance)
@@ -2183,20 +2279,20 @@ Coin* Plant::FindGoldMagnetTarget()
 
 void Plant::GoldMagnetFindTargets()
 {
-	if (GetFreeMagnetItem() == nullptr)
-	{
-		PVZP_ASSERT(false);
-		return;
-	}
-
 	for (;;)
 	{
-		MagnetItem* aMagnetItem = GetFreeMagnetItem();
-		if (aMagnetItem == nullptr)
-			break;
-
 		Coin* aCoin = FindGoldMagnetTarget();
 		if (aCoin == nullptr)
+			break;
+
+		if (aCoin->IsSun())
+		{
+			aCoin->Collect();
+			continue;
+		}
+
+		MagnetItem* aMagnetItem = GetFreeMagnetItem();
+		if (aMagnetItem == nullptr)
 			break;
 
 		aMagnetItem->mPosX = aCoin->mPosX + 15.0f;
@@ -2239,8 +2335,9 @@ void Plant::UpdateGoldMagnetShroom()
 {
 	Reanimation* aBodyReanim = mApp->ReanimationGet(mBodyReanimID);
 
+	// Slots 1..4: finish any already-in-flight coins
 	bool aIsSuckingCoin = false;
-	for (int i = 0; i < MAX_MAGNET_ITEMS; i++)
+	for (int i = 1; i < MAX_MAGNET_ITEMS; i++)
 	{
 		MagnetItem* aMagnetItem = &mMagnetItems[i];
 		if (aMagnetItem->mItemType != MagnetItemType::MAGNET_ITEM_NONE)
@@ -2276,6 +2373,40 @@ void Plant::UpdateGoldMagnetShroom()
 		}
 	}
 
+	// Slot 0: stolen metal shield/armor (15s cooldown -> converts to gold coin, blocks coin/sun attraction while eating)
+	if (mMagnetItems[0].mItemType != MagnetItemType::MAGNET_ITEM_NONE || mGoldMagnetMetalCountdown > 0)
+	{
+		MagnetItem* aMetalItem = &mMagnetItems[0];
+		if (aMetalItem->mItemType != MagnetItemType::MAGNET_ITEM_NONE)
+		{
+			SexyVector2 aVectorToPlant(mX + aMetalItem->mDestOffsetX - aMetalItem->mPosX, mY + aMetalItem->mDestOffsetY - aMetalItem->mPosY);
+			if (aVectorToPlant.Magnitude() > 20.0f)
+			{
+				aMetalItem->mPosX += aVectorToPlant.x * 0.05f;
+				aMetalItem->mPosY += aVectorToPlant.y * 0.05f;
+			}
+		}
+
+		// Loop the glowing + sparking phase of anim_attract (frames 65..76 of 52..82 => 0.45..0.78)
+		if (aBodyReanim && aBodyReanim->mAnimTime >= 0.78f)
+		{
+			aBodyReanim->mAnimTime = 0.45f;
+		}
+
+		if (mGoldMagnetMetalCountdown > 0)
+		{
+			mGoldMagnetMetalCountdown--;
+			if (mGoldMagnetMetalCountdown == 0)
+			{
+				aMetalItem->mItemType = MagnetItemType::MAGNET_ITEM_NONE;
+				PlayIdleAnim(14.0f);
+				mState = PlantState::STATE_READY;
+				mBoard->AddCoin(mX, mY, CoinType::COIN_GOLD, CoinMotion::COIN_MOTION_COIN);
+			}
+		}
+		return;
+	}
+
 	if (mState == PlantState::STATE_MAGNETSHROOM_CHARGING)
 	{
 		if (mStateCountdown == 0)
@@ -2285,8 +2416,12 @@ void Plant::UpdateGoldMagnetShroom()
 	}
 	else if (mState == PlantState::STATE_MAGNETSHROOM_SUCKING)
 	{
-		if (aBodyReanim->ShouldTriggerTimedEvent(0.4f))
+		if (aBodyReanim->ShouldTriggerTimedEvent(0.43f))
 		{
+			if (TryStealMetalItem())
+			{
+				return;
+			}
 			mApp->PlayFoley(FoleyType::FOLEY_MAGNETSHROOM);
 			GoldMagnetFindTargets();
 		}
@@ -2298,17 +2433,78 @@ void Plant::UpdateGoldMagnetShroom()
 			mStateCountdown = RandRangeInt(200, 300);
 		}
 	}
-	else if (!IsAGoldMagnetAboutToSuck() && Sexy::Rand(50) == 0 && FindGoldMagnetTarget())
+	else
 	{
-		mBoard->ShowCoinBank();
-		mState = PlantState::STATE_MAGNETSHROOM_SUCKING;
-		PlayBodyReanim("anim_attract", ReanimLoopType::REANIM_PLAY_ONCE_AND_HOLD, 20, 12.0f);
+		bool aHasMetalTarget = false;
+		for (Zombie* aZombie : mBoard->mZombies)
+		{
+			if (aZombie->mDead || aZombie->mMindControlled || !aZombie->mHasHead || aZombie->IsDeadOrDying())
+				continue;
+			if (aZombie->mZombieHeight != ZombieHeight::HEIGHT_ZOMBIE_NORMAL || aZombie->mZombiePhase == ZombiePhase::PHASE_RISING_FROM_GRAVE)
+				continue;
+			int aDiffY = aZombie->mRow - mRow;
+			Rect aZombieRect = aZombie->GetZombieRect();
+			if (aZombieRect.mX > BOARD_WIDTH || aDiffY > 2 || aDiffY < -2)
+				continue;
+			if (aZombie->mZombiePhase == ZombiePhase::PHASE_DIGGER_TUNNELING ||
+				aZombie->mZombiePhase == ZombiePhase::PHASE_DIGGER_STUNNED ||
+				aZombie->mZombiePhase == ZombiePhase::PHASE_DIGGER_WALKING ||
+				aZombie->mZombieType == ZombieType::ZOMBIE_POGO)
+			{
+				if (!aZombie->mHasObject)
+					continue;
+			}
+			else if (!(aZombie->mHelmType == HelmType::HELMTYPE_PAIL ||
+				aZombie->mHelmType == HelmType::HELMTYPE_FOOTBALL ||
+				aZombie->mShieldType == ShieldType::SHIELDTYPE_DOOR ||
+				aZombie->mShieldType == ShieldType::SHIELDTYPE_LADDER ||
+				aZombie->mZombiePhase == ZombiePhase::PHASE_JACK_IN_THE_BOX_RUNNING))
+				continue;
+
+			int aRadius = aZombie->mIsEating ? 320 : 270;
+			if (GetCircleRectOverlap(mX, mY + 20, aRadius, aZombieRect))
+			{
+				aHasMetalTarget = true;
+				break;
+			}
+		}
+
+		if (!aHasMetalTarget)
+		{
+			for (GridItem* aGridItem : mBoard->mGridItems)
+			{
+				if (!aGridItem->mDead && aGridItem->mGridItemType == GridItemType::GRIDITEM_LADDER)
+				{
+					int aDiffX = abs(aGridItem->mGridX - mPlantCol);
+					int aDiffY = abs(aGridItem->mGridY - mRow);
+					if (std::max(aDiffX, aDiffY) <= 2)
+					{
+						aHasMetalTarget = true;
+						break;
+					}
+				}
+			}
+		}
+
+		if (aHasMetalTarget)
+		{
+			mState = PlantState::STATE_MAGNETSHROOM_SUCKING;
+			PlayBodyReanim("anim_attract", ReanimLoopType::REANIM_PLAY_ONCE_AND_HOLD, 20, 12.0f);
+		}
+		else if (!IsAGoldMagnetAboutToSuck() && Sexy::Rand(50) == 0 && FindGoldMagnetTarget())
+		{
+			mBoard->ShowCoinBank();
+			mState = PlantState::STATE_MAGNETSHROOM_SUCKING;
+			PlayBodyReanim("anim_attract", ReanimLoopType::REANIM_PLAY_ONCE_AND_HOLD, 20, 12.0f);
+		}
 	}
 }
 
 void Plant::RemoveEffects()
 {
 	mApp->RemoveParticle(mParticleID);
+	mApp->RemoveParticle(mCoffeeParticleID);
+	mCoffeeParticleID = ParticleSystemID::PARTICLESYSTEMID_NULL;
 	mApp->RemoveReanimation(mBodyReanimID);
 	mApp->RemoveReanimation(mHeadReanimID);
 	mApp->RemoveReanimation(mHeadReanimID2);
@@ -2575,6 +2771,7 @@ void Plant::UpdateAbilities()
 	else if (mSeedType == SeedType::SEED_SPIKEWEED || mSeedType == SeedType::SEED_SPIKEROCK)    UpdateSpikeweed();
 	else if (mSeedType == SeedType::SEED_TANGLEKELP)                                            UpdateTanglekelp();
 	else if (mSeedType == SeedType::SEED_SCAREDYSHROOM)                                         UpdateScaredyShroom();
+	else if (mSeedType == SeedType::SEED_PLANTERN)                                              UpdatePlantern();
 
 	if (mSubclass == PlantSubClass::SUBCLASS_SHOOTER)
 	{
@@ -2675,6 +2872,10 @@ void Plant::UpdateReanimColor()
 	else if (mSeedType == SeedType::SEED_EXPLODE_O_NUT)
 	{
 		aColorOverride = Color(255, 64, 64);
+	}
+	else if (mSeedType == SeedType::SEED_GOLD_MAGNET && mGoldMagnetMetalCountdown > 0)
+	{
+		aColorOverride = Color(165, 150, 120);
 	}
 	else
 	{
@@ -2869,6 +3070,28 @@ void Plant::Update()
 	{
 		UpdateAbilities();
 		Animate();
+
+		if (mCoffeeCountdown > 0 && !mDead && !mIsAsleep)
+		{
+			mCoffeeCountdown--;
+			mCoffeeSpeedAccum += 80;
+			while (mCoffeeSpeedAccum >= 100 && !mDead)
+			{
+				mCoffeeSpeedAccum -= 100;
+				UpdateAbilities();
+				Animate();
+			}
+
+			if (mCoffeeCountdown == 0)
+			{
+				mCoffeeSpeedAccum = 0;
+				if (mCoffeeParticleID != ParticleSystemID::PARTICLESYSTEMID_NULL)
+				{
+					mApp->RemoveParticle(mCoffeeParticleID);
+					mCoffeeParticleID = ParticleSystemID::PARTICLESYSTEMID_NULL;
+				}
+			}
+		}
 
 		if (mPlantHealth < 0)
 			Die();
@@ -4324,7 +4547,7 @@ void Plant::DoSpecial()
 	{
 		mApp->PlaySample(SOUND_DOOMSHROOM);
 
-		mBoard->KillAllZombiesInRadius(mRow, aPosX, aPosY, 250, 3, true, aDamageRangeFlags);
+		mBoard->KillAllZombiesInRadius(mRow, aPosX, aPosY, 250, 3, true, aDamageRangeFlags, 3600);
 		KillAllPlantsNearDoom();
 
 		mApp->AddPvzpParticle(aPosX, aPosY, static_cast<int>(RenderLayer::RENDER_LAYER_TOP), ParticleEffect::PARTICLE_DOOM);
@@ -4388,9 +4611,27 @@ void Plant::DoSpecial()
 	case SeedType::SEED_INSTANT_COFFEE:
 	{
 		Plant* aPlant = mBoard->GetTopPlantAt(mPlantCol, mRow, PlantPriority::TOPPLANT_ONLY_NORMAL_POSITION);
-		if (aPlant && aPlant->mIsAsleep)
+		if (aPlant)
 		{
-			aPlant->mWakeUpCounter = 100;
+			if (aPlant->mIsAsleep)
+			{
+				aPlant->mWakeUpCounter = 100;
+			}
+			else if (aPlant->mCoffeeCountdown <= 0)
+			{
+				aPlant->mCoffeeCountdown = 3000;
+				aPlant->mCoffeeSpeedAccum = 0;
+				aPlant->mEatenFlashCountdown = std::max(aPlant->mEatenFlashCountdown, 40);
+				mApp->PlayFoley(FoleyType::FOLEY_WAKEUP);
+
+				PvzpParticleSystem* aParticle = mApp->AddPvzpParticle(aPlant->mX + 40.0f, aPlant->mY + 55.0f, aPlant->mRenderOrder + 1, ParticleEffect::PARTICLE_POTTED_ZEN_GLOW);
+				if (aParticle)
+				{
+					aParticle->OverrideColor(nullptr, Color(255, 255, 255, 220));
+					aParticle->OverrideScale(nullptr, 0.65f);
+					aPlant->mCoffeeParticleID = mApp->ParticleGetID(aParticle);
+				}
+			}
 		}
 
 		mState = PlantState::STATE_DOINGSPECIAL;

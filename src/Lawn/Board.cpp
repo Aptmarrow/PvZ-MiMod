@@ -2757,10 +2757,15 @@ PlantingReason Board::CanPlantAt(int theGridX, int theGridY, SeedType theSeedTyp
 			return PlantingReason::PLANTING_NOT_HERE;
 		}
 
-		if (!aPlantOnLawn.mNormalPlant || !aPlantOnLawn.mNormalPlant->mIsAsleep || aPlantOnLawn.mNormalPlant->mWakeUpCounter > 0 ||
+		if (!aPlantOnLawn.mNormalPlant || aPlantOnLawn.mNormalPlant->mWakeUpCounter > 0 ||
 			aPlantOnLawn.mNormalPlant->mOnBungeeState == PlantOnBungeeState::GETTING_GRABBED_BY_BUNGEE)
 		{
-			return PlantingReason::PLANTING_NEEDS_SLEEPING;
+			return PlantingReason::PLANTING_NOT_HERE;
+		}
+
+		if (!aPlantOnLawn.mNormalPlant->mIsAsleep && aPlantOnLawn.mNormalPlant->mCoffeeCountdown > 0)
+		{
+			return PlantingReason::PLANTING_NOT_HERE;
 		}
 
 		return PlantingReason::PLANTING_OK;
@@ -3189,7 +3194,7 @@ void Board::UpdateMousePosition()
 		int aGridY = PlantingPixelToGridY(mApp->mWidgetManager->mLastMouseX, mApp->mWidgetManager->mLastMouseY, aCursorSeedType);
 
 		Plant* aPlant = GetTopPlantAt(aGridX, aGridY, PlantPriority::TOPPLANT_ONLY_NORMAL_POSITION);
-		if (aPlant && aPlant->mIsAsleep && CanPlantAt(aGridX, aGridY, SeedType::SEED_INSTANT_COFFEE) == PlantingReason::PLANTING_OK)
+		if (aPlant && CanPlantAt(aGridX, aGridY, SeedType::SEED_INSTANT_COFFEE) == PlantingReason::PLANTING_OK)
 		{
 			aPlant->mHighlighted = true;
 		}
@@ -9050,10 +9055,6 @@ unsigned int Board::SeedNotRecommendedForLevel(SeedType theSeedType)
 	{
 		SetBit(aNotRec, NotRecommend::NOT_RECOMMENDED_NOCTURNAL, true);
 	}
-	if (theSeedType == SeedType::SEED_INSTANT_COFFEE && StageIsNight())
-	{
-		SetBit(aNotRec, NotRecommend::NOT_RECOMMENDED_AT_NIGHT, true);
-	}
 	if (theSeedType == SeedType::SEED_GRAVEBUSTER && !StageHasGraveStones())
 	{
 		SetBit(aNotRec, NotRecommend::NOT_RECOMMENDED_NEEDS_GRAVES, true);
@@ -9367,7 +9368,7 @@ bool Board::PlantingRequirementsMet(SeedType theSeedType)
 	}
 }
 
-int Board::KillAllZombiesInRadius(int theRow, int theX, int theY, int theRadius, int theRowRange, bool theBurn, int theDamageRangeFlags)
+int Board::KillAllZombiesInRadius(int theRow, int theX, int theY, int theRadius, int theRowRange, bool theBurn, int theDamageRangeFlags, int theDamage)
 {
 	int aKilledZombies = 0;
 	for (Zombie* aZombie : mZombies)
@@ -9387,11 +9388,11 @@ int Board::KillAllZombiesInRadius(int theRow, int theX, int theY, int theRadius,
 			{
 				if (theBurn)
 				{
-					aZombie->ApplyBurn();
+					aZombie->ApplyBurn(theDamage);
 				}
 				else
 				{
-					aZombie->TakeDamage(1800, 18U);
+					aZombie->TakeDamage(theDamage, 18U);
 				}
 
 				aKilledZombies++;

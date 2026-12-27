@@ -219,6 +219,11 @@ public:
 	bool                    mIsAsleep;
 	bool                    mIsOnBoard;
 	bool                    mHighlighted;
+	int32_t                 mMarigoldCoinCount;
+	int32_t                 mGoldMagnetMetalCountdown;
+	int32_t                 mCoffeeCountdown;
+	int32_t                 mCoffeeSpeedAccum;
+	ParticleSystemID        mCoffeeParticleID;
 
 public:
 	Plant();
@@ -285,6 +290,8 @@ public:
 	void                    UpdateShooting();
 	void                    DrawShadow(Graphics* g, float theOffsetX, float theOffsetY);
 	void                    UpdateScaredyShroom();
+	void                    UpdatePlantern();
+	bool                    TryStealMetalItem();
 	int                     DistanceToClosestZombie();
 	void                    UpdateSpikeweed();
 	void                    MagnetShroomAttactItem(Zombie* theZombie);

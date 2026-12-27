@@ -74,6 +74,8 @@ public:
 	int32_t                 mCobTargetRow;
 	ZombieID                mTargetZombieID;
 	int32_t                 mLastPortalX;
+	int32_t                 mPierceCount;
+	ZombieID                mPiercedZombies[4];
 
 public:
 	Projectile();

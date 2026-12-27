@@ -4858,6 +4858,11 @@ void Zombie::AnimateChewSound()
 				mApp->PlayFoley(FoleyType::FOLEY_CHOMP);
 			}
 		}
+		else if (aPlant->mSeedType == SeedType::SEED_CACTUS)
+		{
+			mApp->PlayFoley(FoleyType::FOLEY_CHOMP);
+			TakeDamage(10, 1U << static_cast<unsigned int>(DamageFlags::DAMAGE_BYPASSES_SHIELD));
+		}
 		else
 		{
 			if (aPlant->mSeedType == SeedType::SEED_WALLNUT || aPlant->mSeedType == SeedType::SEED_TALLNUT || aPlant->mSeedType == SeedType::SEED_PUMPKINSHELL)
@@ -8665,14 +8670,14 @@ void Zombie::RemoveColdEffects()
 	}
 }
 
-void Zombie::ApplyBurn()
+void Zombie::ApplyBurn(int theDamage)
 {
 	if (mDead || mZombiePhase == ZombiePhase::PHASE_ZOMBIE_BURNED)
 		return;
 
-	if (mBodyHealth >= 1800 || mZombieType == ZombieType::ZOMBIE_BOSS)
+	if (mBodyHealth >= theDamage || mZombieType == ZombieType::ZOMBIE_BOSS)
 	{
-		TakeDamage(1800, 18U);
+		TakeDamage(theDamage, 18U);
 		return;
 	}
 
